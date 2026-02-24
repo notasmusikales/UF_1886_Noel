@@ -29,5 +29,5 @@
 
 ## Observaciones
 
-- Odoo y PostgreSQL están alineados en los tres entornos (misma versión)
+- Odoo y PostgreSQL están alineados en los tres entornos (misma versión).
 - Hop también está alineado por el tag de la imagen (`2.17.0`).
